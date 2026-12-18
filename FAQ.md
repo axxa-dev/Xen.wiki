@@ -58,4 +58,4 @@ In [Discussions](https://github.com/axxa-dev/Xen/discussions). **Q&A** is for ho
 
 ## Where do I report a problem?
 
-Search the [issue tracker](https://github.com/axxa-dev/Xen/issues) first, then [open a report](https://github.com/axxa-dev/Xen/issues/new/choose): the form asks for the version or revision, the platform, the renderer, what you expected and what happened, and a minimal example with synthetic data. A possible vulnerability does not go to the public tracker: use **Security → Report a vulnerability** on the repository if it is offered, or ask a maintainer for a private channel without describing the issue.
+Search the [issue tracker](https://github.com/axxa-dev/Xen/issues) first, then [open a report](https://github.com/axxa-dev/Xen/issues/new/choose): the form asks for the version or revision, the platform, the renderer, what you expected and what happened, and a minimal example with synthetic data. A possible vulnerability does not go to the public tracker: use [**Security → Report a vulnerability**](https://github.com/axxa-dev/Xen/security/advisories/new), which only the maintainers can read.
