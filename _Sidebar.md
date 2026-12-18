@@ -11,4 +11,5 @@
 - [Studio](https://xen.axxa.dev/try)
 - [Architecture](https://xen.axxa.dev/architecture)
 - [Documentation](https://xen.axxa.dev/docs)
+- [Discussions](https://github.com/axxa-dev/Xen/discussions)
 - [crates.io](https://crates.io/crates/xen-ui)

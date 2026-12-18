@@ -12,6 +12,7 @@ XEN is a native Rust UI engine. The application composes a flat scene every fram
 | Use the ready-made controls | [Components](Components) |
 | Have a coding agent write XEN code | [For coding agents](For-coding-agents) |
 | Know whether XEN fits my project | [FAQ](FAQ) |
+| Ask a question, propose an idea or show what I built | [Discussions](https://github.com/axxa-dev/Xen/discussions) |
 | Try the controls in a browser | [Interactive Studio](https://xen.axxa.dev/try) |
 | See how a frame goes from input to pixels | [Architecture map](https://xen.axxa.dev/architecture) |
 | Read the exact rules | [Documentation](https://xen.axxa.dev/docs) |

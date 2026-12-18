@@ -48,10 +48,14 @@ No. XEN is its own engine. It started from ideas in gpui-pre and gpui-mobile, an
 
 As a crate, never by changing the engine: a component (`Element`), a reader that returns a resource the engine draws, or a companion that works beside the application (`xen::Extension`). `python3 tools/new-extension.py` starts one with a passing test; the guide is [`docs/user/extensions.md`](https://github.com/axxa-dev/Xen/blob/main/docs/user/extensions.md).
 
-## What is the licence?
+## What is the license?
 
-Apache-2.0. Each crate ships the licence text and the provenance notice.
+Apache-2.0. Each crate ships the license text and the provenance notice.
+
+## Where do I ask a question or propose something?
+
+In [Discussions](https://github.com/axxa-dev/Xen/discussions). **Q&A** is for how to do something with XEN, **Ideas** for a missing primitive, port or component, and **Show and tell** for an application, component or extension you built. An application can also be listed on [the Apps page](https://xen.axxa.dev/apps).
 
 ## Where do I report a problem?
 
-Search the [issue tracker](https://github.com/axxa-dev/Xen/issues) first. Include the version or revision, the operating system, the renderer, what you expected and what happened, and a minimal example with synthetic data. A possible vulnerability does not go to the public tracker: use **Security → Report a vulnerability** on the repository if it is offered, or ask a maintainer for a private channel without describing the issue.
+Search the [issue tracker](https://github.com/axxa-dev/Xen/issues) first, then [open a report](https://github.com/axxa-dev/Xen/issues/new/choose): the form asks for the version or revision, the platform, the renderer, what you expected and what happened, and a minimal example with synthetic data. A possible vulnerability does not go to the public tracker: use **Security → Report a vulnerability** on the repository if it is offered, or ask a maintainer for a private channel without describing the issue.
